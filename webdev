@@ -1,0 +1,49 @@
+Arguments
+{
+  "method": "GET",
+  "path": "config"
+}
+Result
+{
+  "ok": true,
+  "revision": 1,
+  "resource_id": "wdp_55cecb41723fbe4c81390e5b",
+  "config": {
+    "version": 1,
+    "build": {
+      "command": "npx --yes pnpm@10.18.0 install --frozen-lockfile && npx --yes pnpm@10.18.0 build:static",
+      "outputDirectory": "dist/public"
+    },
+    "features": {
+      "database": false,
+      "server": false
+    },
+    "runtime": {
+      "port": 3000,
+      "dev_commands": [
+        {
+          "name": "web",
+          "command": "pnpm dev:static",
+          "port": 3000
+        }
+      ]
+    },
+    "secrets": {},
+    "branding": {
+      "hideManusBadge": false
+    },
+    "analytics": {
+      "enabled": true
+    }
+  },
+  "publishing": {
+    "auto_publish": false
+  },
+  "secrets": {},
+  "git_repository": {
+    "provider": "manus"
+  },
+  "preview_origin": "https://8328-inie9xxpulnwl0fdzo7kx-5b9f5a23.sg1.manus.computer",
+  "project_dir": "/home/ubuntu/designku",
+  "runtime_sync": "noop"
+}
