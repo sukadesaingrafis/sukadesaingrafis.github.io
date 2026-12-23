@@ -1532,3 +1532,10 @@ p {
   .portfolio-gallery { grid-template-columns: 1fr; gap: 22px; }
   .portfolio-view { opacity: 1; }
 }
+
+.site-logo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    display: block;
+}
