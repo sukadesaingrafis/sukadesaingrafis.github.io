@@ -1,2 +1,3 @@
-<img src="assets/logo.webp" alt="Logo Suka Desain Grafis">
-<img src="assets/portfolio1.webp" alt="Poster Suka Desain Grafis">
+<img src="assets/logo.webp"
+     alt="Logo Suka Desain Grafis"
+     class="site-logo">
