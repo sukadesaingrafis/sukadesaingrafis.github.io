@@ -1539,3 +1539,22 @@ p {
     object-fit: contain;
     display: block;
 }
+/* PERBAIKAN JARAK TULISAN */
+
+body {
+    letter-spacing: normal;
+    word-spacing: normal;
+}
+
+h1, h2, h3, h4 {
+    letter-spacing: -0.03em;
+    word-spacing: normal;
+}
+
+p, a, button, span, li {
+    word-spacing: normal;
+}
+
+p {
+    line-height: 1.6;
+}
