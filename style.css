@@ -1541,6 +1541,21 @@ p {
     display: block;
 }
 /* PERBAIKAN JARAK TULISAN & GALERI */
+.hero-content .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;               /* jarak titik hijau ke tulisan */
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  word-spacing: -0.1em;
+  line-height: 1.2;
+  margin-bottom: 10px;    /* jarak ke judul "Ide hebat, visual yang kuat." */
+}
+
+.hero-content .eyebrow .status-dot {
+  margin-right: 0;        /* cegah jarak ganda bareng gap */
+}
 body {
   letter-spacing: normal;
   word-spacing: normal;
@@ -1549,11 +1564,6 @@ body {
 h1, h2, h3, h4 {
   letter-spacing: -0.025em;
   word-spacing: normal;
-}
-
-.eyebrow {
-  letter-spacing: 0.08em;
-  word-spacing: 0.05em;
 }
 
 p, a, button, span, li {
