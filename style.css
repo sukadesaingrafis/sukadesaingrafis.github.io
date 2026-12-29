@@ -19,8 +19,9 @@
   --font: "DM Sans", sans-serif;
   --heading: "Space Grotesk", sans-serif;
 }
-
-* {
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -109,11 +110,11 @@ p {
 }
 
 .eyebrow {
-  color: var(--accent);
-  font-size: .76rem;
-  font-weight: 800;
-  letter-spacing: 2.5px;
-  margin-bottom: 20px;
+  display: inline-flex;
+  align-items: center;
+  letter-spacing: 0.08em;
+  word-spacing: 0.05em;
+  margin-bottom: 14px;
 }
 
 /* HEADER */
@@ -1539,22 +1540,45 @@ p {
     object-fit: contain;
     display: block;
 }
-/* PERBAIKAN JARAK TULISAN */
-
+/* PERBAIKAN JARAK TULISAN & GALERI */
 body {
-    letter-spacing: normal;
-    word-spacing: normal;
+  letter-spacing: normal;
+  word-spacing: normal;
 }
 
 h1, h2, h3, h4 {
-    letter-spacing: -0.03em;
-    word-spacing: normal;
+  letter-spacing: -0.025em;
+  word-spacing: normal;
+}
+
+.eyebrow {
+  letter-spacing: 0.08em;
+  word-spacing: 0.05em;
 }
 
 p, a, button, span, li {
-    word-spacing: normal;
+  word-spacing: normal;
 }
 
 p {
-    line-height: 1.6;
+  line-height: 1.65;
+}
+
+/* Pastikan galeri 12 karya tetap rapi di GitHub Pages */
+.portfolio-gallery {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px 22px;
+}
+
+@media (max-width: 900px) {
+  .portfolio-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .portfolio-gallery {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
 }
